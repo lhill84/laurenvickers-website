@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lauren Vickers Virtual Assistant LLC</title>
+  <meta name="description" content="Lauren Vickers Virtual Assistant LLC provides reliable, professional virtual assistant services including administrative support, marketing coordination, and client communications." />
+  <style>
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: #1f2933;
+      background-color: #ffffff;
+      line-height: 1.6;
+    }
+    header {
+      padding: 3rem 1.5rem;
+      text-align: center;
+      background-color: #f8fafc;
+    }
+    header img {
+      max-width: 200px;
+      margin-bottom: 1rem;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.2rem;
+      font-weight: 600;
+    }
+    header p {
+      max-width: 700px;
+      margin: 1rem auto 0;
+      font-size: 1.1rem;
+      color: #4b5563;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 1rem;
+      border-bottom: 1px solid #e5e7eb;
+      background-color: #ffffff;
+    }
+    nav a {
+      text-decoration: none;
+      color: #1f2933;
+      font-weight: 500;
+    }
+    section {
+      padding: 4rem 1.5rem;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    section h2 {
+      font-size: 1.8rem;
+      margin-bottom: 1rem;
+      font-weight: 600;
+    }
+    section p {
+      max-width: 750px;
+      color: #374151;
+    }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+    .service-card {
+      padding: 1.5rem;
+      border: 1px solid #e5e7eb;
+      border-radius: 12px;
+      background-color: #ffffff;
+    }
+    .service-card h3 {
+      margin-top: 0;
+      font-size: 1.1rem;
+      font-weight: 600;
+    }
+    footer {
+      padding: 2rem 1.5rem;
+      text-align: center;
+      background-color: #f8fafc;
+      color: #6b7280;
+      font-size: 0.9rem;
+    }
+    .contact-box {
+      margin-top: 2rem;
+      padding: 2rem;
+      border-radius: 12px;
+      background-color: #f8fafc;
+      max-width: 600px;
+    }
+    .contact-box p {
+      margin: 0.5rem 0;
+    }
+    .contact-box input, .contact-box textarea {
+      width: 100%;
+      padding: 0.75rem;
+      margin-top: 0.5rem;
+      margin-bottom: 1rem;
+      border: 1px solid #d1d5db;
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+    .contact-box button {
+      padding: 0.75rem 1.5rem;
+      background-color: #1f2933;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+    .contact-box button:hover {
+      background-color: #111827;
+    }
+  </style>
+</head>
+<body>
+
+  <header id="home">
+    <img src="Elegant logo for Lauren Vickers.png" alt="Lauren Vickers Virtual Assistant Logo" />
+    <h1>Lauren Vickers Virtual Assistant LLC</h1>
+    <p>Reliable, organized, and people-first virtual assistant support for busy professionals and growing businesses.</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About</h2>
+    <p>
+      I’m Lauren, a professional virtual assistant with extensive experience supporting healthcare organizations, executives, and community-focused businesses. My background spans administrative support, marketing coordination, client communications, and project organization — all grounded in a people-first, detail-oriented approach.
+    </p>
+    <p>
+      I partner with clients who need dependable support, clear communication, and someone they can trust to follow through. My goal is simple: to take tasks off your plate so you can focus on what matters most.
+    </p>
+  </section>
+
+  <section id="services">
+    <h2>Services</h2>
+    <p>Support is customized based on your needs, schedule, and priorities. Services include:</p>
+
+    <div class="services">
+      <div class="service-card">
+        <h3>Administrative Support</h3>
+        <p>Email management, calendar coordination, document preparation, data entry, and general organization.</p>
+      </div>
+      <div class="service-card">
+        <h3>Marketing & Communications</h3>
+        <p>Social media scheduling, content coordination, basic analytics tracking, presentations, and outreach support.</p>
+      </div>
+      <div class="service-card">
+        <h3>CRM & Lead Tracking</h3>
+        <p>Inbound lead tracking, referral follow-up, spreadsheet organization, and simple reporting.</p>
+      </div>
+      <div class="service-card">
+        <h3>Event & Project Coordination</h3>
+        <p>Support for events, meetings, vendor coordination, and short-term or ongoing projects.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>If you’re interested in working together or would like to learn more, please fill out the form below.</p>
+
+    <div class="contact-box">
+      <form action="mailto:lhill84@icloud.com" method="post" enctype="text/plain">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required />
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required />
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Lauren Vickers Virtual Assistant LLC
+  </footer>
+
+</body>
+</html>
